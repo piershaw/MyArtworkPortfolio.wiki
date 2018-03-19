@@ -37,13 +37,12 @@ Android but only I have it its not in the store
 ![](https://github.com/piershaw/MyArtworkPortfolio/blob/master/penceil004.jpg)
 ![](https://github.com/piershaw/MyArtworkPortfolio/blob/master/pencil001.jpg)
 ![](https://github.com/piershaw/MyArtworkPortfolio/blob/master/dog01.jpg)
-![](https://github.com/piershaw/MyArtworkPortfolio/blob/master/women01.jpg)
 ![](https://github.com/piershaw/MyArtworkPortfolio/blob/master/kitsonP.jpg)
-![](https://github.com/piershaw/MyArtworkPortfolio/blob/master/page.jpg
-![](https://github.com/piershaw/MyArtworkPortfolio/blob/master/applied01.png
-![](https://github.com/piershaw/MyArtworkPortfolio/blob/master/applied02.png
+![](https://github.com/piershaw/MyArtworkPortfolio/blob/master/page.jpg)
+![](https://github.com/piershaw/MyArtworkPortfolio/blob/master/applied01.png)
+![](https://github.com/piershaw/MyArtworkPortfolio/blob/master/applied02.png)
 ![](https://github.com/piershaw/MyArtworkPortfolio/blob/master/outside.jpg)
-![](https://github.com/piershaw/MyArtworkPortfolio/blob/master/YETI9.png
+![](https://github.com/piershaw/MyArtworkPortfolio/blob/master/YETI9.png)
 ![](https://github.com/piershaw/MyArtworkPortfolio/blob/master/Dodges01.jpg)
 
 
